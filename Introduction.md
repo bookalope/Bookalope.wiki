@@ -1,0 +1,16 @@
+Originally developed by software veteran [Jens Tröger](https://www.linkedin.com/in/jenstroeger/), Bookalope is a set of powerful tools geared to help you in all stages of your book design and book conversion process. It is a time-efficient and budget-conscious solution to your workflow needs for book production, which uses a custom-designed [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) to ensure your content is clean, structured, and precise. Bookalope not only gives you the tools to craft a unique book creation, it also ensures that your book meets all industry standards. In short, Bookalope fast-tracks and streamlines your book production workflow so you can focus on the important things. Here’s how it works:
+
+ 1. Upload your manuscript. That’s it! Bookalope’s AI then analyzes the book’s structure and runs your book through an initial cleanup.
+ 2. You review the structure, optionally enrich it with more information, and select more clean-up options to further improve your book. Bookalope can also check your content for all sorts of spelling, typographical, and punctuation issues which you’re free to fix or ignore. Almost there…
+ 3. All set! You can now download your manuscript in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
+
+In addition to these powerful conversion tools, Bookalope offers you an intuitive and easy web interface to manage your books and book conversions, the metadata for your books, as well as secure and reliable billing.
+
+### More neat features
+
+Bookalope offers many useful features that make working with books easier on many levels. As a teaser, here are some of the neatest…
+
+- **Automatic content generation**. You know how books have a title and copyright page, or how some books contain additional publisher or author information? Bookalope can generate such content from metadata that you supply, making it easy to automatically inject missing pages or promotional materials.
+- **Check and redirect broken links**. Your book may contain references to external resources on the internet; however, these resources may have moved or have been deleted, in which case your book contains stale links. Bookalope can check your book for such stale links and automatically replace them with a link to an archived resource from the [Wayback Machine](http://web.archive.org/).
+- **Book cover image generations**. If you don’t want to supply a cover image for your book then Bookalope can generate one for you. We developed the [cover image generator](https://github.com/mgiraldo/tenprintcover-py) based on and in collaboration with the [_Generative ebook covers_ project](https://www.nypl.org/blog/2014/09/03/generative-ebook-covers) by the NY Public Library.
+- **Built-in ebook validation**. By default, _all_ ebooks that Bookalope produces run through [EPUBCheck](https://github.com/w3c/epubcheck) and [DAISY’s Ace](https://github.com/daisy/ace/), and for development we always check our tests with [Flightdeck](https://www.ebookflightdeck.com/). So, you can rest assured that your ebooks meet the highest quality standards.
