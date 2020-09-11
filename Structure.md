@@ -178,7 +178,7 @@ However, sometimes it’s necessary to keep a page break in which case Bookalope
 
 <img src="img/structure-break-dropdown.jpg" alt="" width="75%" />
 
-Select the **Chapter kind** to tell Bookalope more about the kind of chapter that the new _Chapter Title_ will open here.
+Select the **Chapter kind** to tell Bookalope more about the kind of chapter that the new _Chapter Title_ will open here. Optionally you can enter a title for the new chapter as well as manage whether that title ought to be listed in the TOC or whether it should be hidden. These options are the same as for the paragraph headings [above](#paragraphs).
 
 #### Images
 
