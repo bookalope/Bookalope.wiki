@@ -10,6 +10,7 @@
 &emsp;[Dragging elements](#dragging-elements)  
 &emsp;[Labeling elements](#labeling-elements)  
 &emsp;&emsp;[Paragraphs](#paragraphs)  
+&emsp;&emsp;[Paragraph inline elements](#paragraph-inline-elements)  
 &emsp;&emsp;[Page breaks](#page-breaks)  
 &emsp;&emsp;[Images](#images)  
 &emsp;&emsp;[Tables](#tables)  
@@ -158,6 +159,8 @@ Even simpler is the dropdown for a normal _Paragraph_:
 
 Similar to the different section headings you can check the **Insert chapter break before** option in order to open a new chapter right before this paragraph.
 
+#### Paragraph inline elements
+
 So far we’ve talked about managing the paragraph itself, but we haven’t talked about its content. You probably have noticed already that some paragraph text is blue, some text has a light-blue background color, or text is printed in italic or bold font.
 
 <img src="img/structure-par-inline.jpg" alt="" width="75%" />
@@ -168,7 +171,13 @@ Notice the bold letter “i” next to every text portion with a style deviation
 
 Like with paragraphs, we can review how Bookalope has interpreted these style changes and we can make adjustments if necessary. For example, if a text portion uses italicized text and the paragraph’s styling does not then Bookalope will label that text portion as _Emphasized text_. Other labels are _Normal text_ or _Strong text_, as well as _Small-caps text_.
 
-Internal and external links are shown as blue text, whereas notes are shows with a blue outline and a light-blue background.
+Similar to style changes, Bookalope shows line breaks as red [pilcrows](https://en.wikipedia.org/wiki/Pilcrow) which you can either _Keep_, _Ignore_, or turn into a _New paragraph_ break:
+
+<img src="img/structure-par-inline-br.jpg" alt="" width="75%" />
+
+If a paragraph contains multiple inline elements, then you can also bulk-change these inline elements all at once! If you press the `Alt` key while making a selection for a single style change (or line break) then that change will cascade to _all_ style changes (or line breaks) in the same paragraph. **Important**: due to how browsers implement their select elements, please press the `Alt` key _before_ you click the select and release it _after_ you’ve made your selection.
+
+Internal and external links are shown as blue text, whereas notes are shown with a blue outline and a light-blue background.
 
 #### Page breaks
 
