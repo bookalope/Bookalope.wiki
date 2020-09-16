@@ -153,6 +153,12 @@ _Section_, _Subsection_, and _Sub-subsections_ have a similar dropdown:
 
 Here too you can remove the heading from the book’s TOC or hide it in the book. In addition, check the **Insert chapter break before** option if you’d like to open a new chapter right before this header; if you do, you can select the chapter kind in the same way you did for _Chapter_ headings.
 
+If your paragraph is a list item, whether for a bullet list or a numbered list, then you can modify the list item’s indentation level:
+
+<img src="img/structure-list-dropdown.jpg" alt="" width="75%" />
+
+That’s particulalry useful if you’re working with plain paragraphs whose text content mimics a list item. Bookalope is good about recognizing such paragraphs and labeling them correctly. More importantly, once you’ve confirmed that the paragraph is indeed a list item Bookalope automatically removes the bullet or number, thus creating a properly structured list.
+
 Even simpler is the dropdown for a normal _Paragraph_:
 
 <img src="img/structure-par-dropdown.jpg" alt="" width="75%" />
