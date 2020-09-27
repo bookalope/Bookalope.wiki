@@ -217,7 +217,11 @@ Like images, you can keep tables as they are or you can set them to be ignored a
 
 <img src="img/structure-table-dropdown.jpg" alt="" width="75%" />
 
-Using the **First row is the table’s header** and the **First column is the table’s header**, you can also specify how Bookalope should treat a table’s first row and column. Additionally, you can enter a caption text here or you can mark a paragraph as caption for the table.
+Using the **First row is the table’s header** and the **First column is the table’s header** checkboxes, you can also specify how Bookalope should treat a table’s first row and column.
+
+Some tables, however, contain only text that may be better managed as a paragraph or an item list. In that case, you can _flatten_ the rows of such a table table: Bookalope will join all paragraphs of a row into a single paragraph and separate them using a line break. Flattening all rows of a table in that way allows you to replace that entire table with a more manageable—and more accessible!—content structure.
+
+And, like with images, you can enter a caption text or you can mark a paragraph as caption for the table.
 
 ### Failed import
 
