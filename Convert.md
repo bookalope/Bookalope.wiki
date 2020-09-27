@@ -67,6 +67,8 @@ Depending on the plan that you’ve assigned to this Bookflow and depending on t
 
 **Generate missing content from metadata**. Traditionally, books have a cover page, a half-title and a title page, a copyright page, a TOC, and so forth. Given the correct [metadata](web-application#metadata) for your book, Bookalope can generate such content automatically from the metadata. Even better, if you have publisher specific marketing content or would like to add a customized menu into your e/book, then you can do so using this option. Please [contact us](https://bookalope.net/contact.html) to set up this feature and the customized content for your account.
 
+**Exporting notes**. Bookalope manages text notes for you, and upon exporting your book you can choose whether you’d like those notes transformed into footnotes or endnotes. Footnotes are automatically enumerated across the whole book, whereas endnotes restart enumerating with every chapter. Furthermore, Bookalope will look for an “Endnote” chapter to consolidate your notes, and if no such chapter exists in your book it will create one for you.
+
 **Generate placable InDesign Story only**. If you export an InDesign document, you have a choice between converting your document into a styled and designed document, or an unstyled but structured Story file that you can place into your own InDesign documents.
 
 ### Download
