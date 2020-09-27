@@ -1,16 +1,67 @@
-Originally developed by software veteran [Jens Tröger](https://www.linkedin.com/in/jenstroeger/), Bookalope is a set of powerful tools geared to help you in all stages of your book design and book conversion process. It is a time-efficient and budget-conscious solution to your workflow needs for book production, which uses a custom-designed [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) to ensure your content is clean, structured, and precise. Bookalope not only gives you the tools to craft a unique book creation, it also ensures that your book meets all industry standards. In short, Bookalope fast-tracks and streamlines your book production workflow so you can focus on the important things. Here’s how it works:
+# Content
 
- 1. Upload your manuscript. That’s it! Bookalope’s AI then analyzes the book’s structure and runs your book through an initial cleanup.
- 2. You review the structure, optionally enrich it with more information, and select more clean-up options to further improve your book. Bookalope can also check your content for all sorts of spelling, typographical, and punctuation issues which you’re free to fix or ignore. Almost there…
- 3. All set! You can now download your manuscript in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
+[Overview](#overview)
+[Content and presentation](#content-and-presentation)
+[How Bookalope works](#how-bookalope-works)
+&emsp;[Import](#import)
+&emsp;[Content checks](#content-check)
+&emsp;[Convert](#convert)
+&emsp;[There’s more](#theres-more)
+[Notes](#notes)
+&emsp;[Buzzwords](#buzzwords)
+&emsp;[What if…](#what-if)
 
-In addition to these powerful conversion tools, Bookalope offers you an intuitive and easy web interface to manage your books and book conversions, the metadata for your books, as well as secure and reliable billing.
+# Overview
 
-### More neat features
+Originally developed by software veteran [Jens Tröger](https://www.linkedin.com/in/jenstroeger/), Bookalope is a set of powerful tools geared to help you in all stages of your book design and book conversion process.
 
-Bookalope offers many useful features that make working with books easier on many levels. As a teaser, here are some of the neatest…
+Bookalope is a time-efficient and budget-conscious solution to your workflow needs for book production. It uses a custom-designed [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) to ensure your content is clean, well structured, and precise. Bookalope not only gives you the tools to create a unique book, it also ensures that your book meets all industry standards. In short, Bookalope fast-tracks and streamlines your book production workflow so you can focus on the important things. Here’s how it works.
 
-- **Automatic content generation**. You know how books have a title and copyright page, or how some books contain additional publisher or author information? Bookalope can generate such content from metadata that you supply, making it easy to automatically inject missing pages or promotional materials.
-- **Check and redirect broken links**. Your book may contain references to external resources on the internet; however, these resources may have moved or have been deleted, in which case your book contains stale links. Bookalope can check your book for such stale links and automatically replace them with a link to an archived resource from the [Wayback Machine](http://web.archive.org/).
-- **Book cover image generations**. If you don’t want to supply a cover image for your book then Bookalope can generate one for you. We developed the [cover image generator](https://github.com/mgiraldo/tenprintcover-py) based on and in collaboration with the [_Generative ebook covers_ project](https://www.nypl.org/blog/2014/09/03/generative-ebook-covers) by the NY Public Library.
-- **Built-in ebook validation**. By default, _all_ ebooks that Bookalope produces run through [EPUBCheck](https://github.com/w3c/epubcheck) and [DAISY’s Ace](https://github.com/daisy/ace/), and for development we always check our tests with [Flightdeck](https://www.ebookflightdeck.com/). So, you can rest assured that your ebooks meet the highest quality standards.
+# Content and presentation
+
+In our workshop at the [2020 Digital Publishing Summit](https://www.edrlab.org/events/digital-publishing-summit-2020/) we dove deep into the importance of separating the content of your book from its presentation; you can watch the full video [here](https://www.youtube.com/watch?v=iriRUaaLmRA). Working efficiently with Bookalope means working primarily with the content of your book—as _separate_ from the content’s later presentation using various export file formats. For example, generating an accessible, reflowable, and responsive ebook requires different presentation rules of your book’s content than generating a print-ready book for a fixed page size and font settings.
+
+Traditionally, it’s the book designer’s job to take a book and design a print representation of the book’s content following the specifications of a publishing house. She’ll express the structure of the content using different fonts and sizes, design headings, main text, spacing, and controlling how text flows across pages and around images. As a result, we’ve become very familiar with noticing the _visually designed_ content of a book.
+
+When you upload your book to Bookalope, chances are that the structure of your book is already styled in some way. Maybe it’s not perfect, maybe it’s inconsistent, maybe it’s just a sketch that helped you focus on writing the content. It doesn’t really matter. What matters is that Bookalope takes your file and attempts to extract the structure of your book based on the styling present in the file. In a sense, Bookalope attempts to undo the design process.
+
+# How Bookalope works
+
+Analyzing and converting a book manuscript with Bookalope consists of three steps, and we’ll walk through them in detail later. But it’s good to get a sense for them already:
+
+### Import
+
+Upload your manuscript. Bookalope’s AI then analyzes the book’s structure and runs your book through an initial cleanup. You review the structure, enrich it with more information (optional), and select more clean-up options to further improve your book.
+
+### Content checks
+
+Bookalope also checks your content for all sorts of spelling, typographical, and punctuation issues which you’re free to fix or ignore. If needed you can still make minor edits to your book, to give it that last perfect polish.
+
+### Convert
+
+And you’re all set! You can now download your book in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
+
+### There’s more
+
+In addition to these powerful manuscript analysis and conversion tools, Bookalope offers you an intuitive and easy web interface to manage your books and book conversions, and the metadata for your books. On top of that, it ensures you get secure and reliable billing using [Stripe](https://stripe.com/).
+
+# Notes
+
+Before we get started, we wanted to share a few general thoughts and notes about Bookalope.
+
+### All the buzzwords
+
+We live in a world of buzzwords, all vying for our attention. Some of the buzzwords used in publishing are _born accessible_, _linear_ or _single-source workflows_, _digital-first publishing_, or _XML workflows_.
+
+At Bookalope we just want to create beautiful books. But if you’d ask about our workflow approach then we’d tell you that by design Bookalope implements all of these buzzwords. If you want to learn more then please [watch your presentation](https://www.youtube.com/watch?v=iriRUaaLmRA) at the [2020 Digital Publishing Summit](https://www.edrlab.org/events/digital-publishing-summit-2020/).
+
+### What if…
+
+And finally, let’s tease you with a few ideas of what intelligent publishing tools could do. So, how would you change your work with books if you could…
+
+- fix and update your existing backlog of old, even invalid ebooks automatically?
+- optimize ebook markup?
+- import Word files and invalid ebooks directly into Adobe InDesign as structured and clean documents?
+- build accessible, [Level AA](https://www.w3.org/WAI/WCAG21/quickref/) rated ebooks with just a few mouse-clicks and without writing a single line of code?
+
+For a more detailed and technical exploration of this, we invite you to read our blog [Books are software, too](https://medium.com/@jens.troeger/books-are-software-too-ca28c944a61d).
