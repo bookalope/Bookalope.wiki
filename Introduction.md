@@ -1,16 +1,16 @@
 # Content
 
-[Overview](#overview)
-[Content and presentation](#content-and-presentation)
-[How Bookalope works](#how-bookalope-works)
-&emsp;[Import](#import)
-&emsp;[Content checks](#content-check)
-&emsp;[Convert](#convert)
-&emsp;[Test book version](#test-book-version)
-&emsp;[There’s more](#theres-more)
-[Notes](#notes)
-&emsp;[Buzzwords](#buzzwords)
-&emsp;[What if…](#what-if)
+[Overview](#overview)  
+[Content and presentation](#content-and-presentation)  
+[How Bookalope works](#how-bookalope-works)  
+&emsp;[Import](#import)  
+&emsp;[Content checks](#content-check)  
+&emsp;[Convert](#convert)  
+&emsp;[Test book version](#test-book-version)  
+&emsp;[There’s more](#theres-more)  
+[Notes](#notes)  
+&emsp;[Buzzwords](#buzzwords)  
+&emsp;[What if…](#what-if)  
 
 # Overview
 

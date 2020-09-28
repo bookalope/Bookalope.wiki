@@ -1,11 +1,11 @@
 # Content
 
-[Introduction](#introduction)
-[Books](#books)
-&emsp;[Create a new book](#create-a-new-book)
-&emsp;[Manage a book and its Bookflows](#manage-a-book-and-its-bookflows)
-[Bookshelves](#bookshelves)
-[Managing books and bookshelves](#managing-books-and-bookshelves)
+[Introduction](#introduction)  
+[Books](#books)  
+&emsp;[Create a new book](#create-a-new-book)  
+&emsp;[Manage a book and its Bookflows](#manage-a-book-and-its-bookflows)  
+[Bookshelves](#bookshelves)  
+[Managing books and bookshelves](#managing-books-and-bookshelves)  
 
 # Introduction
 

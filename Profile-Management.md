@@ -1,9 +1,9 @@
 # Content
 
-[Introduction](#introduction)
-[User profile](#user-profile)
-[Billing](#billing)
-[Plans](#plans)
+[Introduction](#introduction)  
+[User profile](#user-profile)  
+[Billing](#billing)  
+[Plans](#plans)  
 
 # Introduction
 

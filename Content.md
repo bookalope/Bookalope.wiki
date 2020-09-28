@@ -1,13 +1,13 @@
 # Content
 
-[Introduction](#introduction)
-&emsp;[Page overview](#page-overview)
-[Options](#options)
-[Your document](#your-document)
-&emsp;[Dragging chapters](#dragging-chapters)
-&emsp;[Fixing issues](#fixing-issues)
-&emsp;[Editing content](#editing-content)
-[Done](#done)
+[Introduction](#introduction)  
+&emsp;[Page overview](#page-overview)  
+[Options](#options)  
+[Your document](#your-document)  
+&emsp;[Dragging chapters](#dragging-chapters)  
+&emsp;[Fixing issues](#fixing-issues)  
+&emsp;[Editing content](#editing-content)  
+[Done](#done)  
 
 # Introduction
 

@@ -1,13 +1,12 @@
 # Content
 
-[Introduction](#introduction)
-&emsp;[Test version and full version](#test-version-and-full-version)
-&emsp;[Page overview](#page-overview)
-[Managing plans](#managing-plans)
-[Converting your book](#converting-your-book)
-&emsp;[Conversion options](#conversion-options)
-&emsp;[Download](#download)
-[Done](#done)
+[Introduction](#introduction)  
+&emsp;[Page overview](#page-overview)  
+[Managing plans](#managing-plans)  
+[Converting your book](#converting-your-book)  
+&emsp;[Conversion options](#conversion-options)  
+&emsp;[Download](#download)  
+[Done](#done)  
 
 # Introduction
 

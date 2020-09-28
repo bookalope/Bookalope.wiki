@@ -1,8 +1,8 @@
 # Content
 
-[Introduction](#introduction)
-[Managing the Table of Contents](#managing-the-table-of-contents)
-[Book cover image](#book-cover-image)
+[Introduction](#introduction)  
+[Managing the Table of Contents](#managing-the-table-of-contents)  
+[Book cover image](#book-cover-image)  
 
 # Introduction
 

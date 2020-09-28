@@ -1,10 +1,10 @@
 # Content
 
-[Introduction](#introduction)
-[Bookflow steps](#bookflow-steps)
-[Metadata](#metadata)
-&emsp;[Book metadata](#book-metadata)
-&emsp;[Bookflow metadata](#bookflow-metadata)
+[Introduction](#introduction)  
+[Bookflow steps](#bookflow-steps)  
+[Metadata](#metadata)  
+&emsp;[Book metadata](#book-metadata)  
+&emsp;[Bookflow metadata](#bookflow-metadata)  
 
 # Introduction
 

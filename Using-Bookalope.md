@@ -1,11 +1,11 @@
 # Content
 
-[Introduction](#introduction)
-[Getting started](#getting-started)
-[Using Bookalope](#using-bookalope)
-&emsp;[Bookflows](#bookflows)
-&emsp;[The tools](#the-tools)
-&emsp;[Recipes](recipes)
+[Introduction](#introduction)  
+[Getting started](#getting-started)  
+[Using Bookalope](#using-bookalope)  
+&emsp;[Bookflows](#bookflows)  
+&emsp;[The tools](#the-tools)  
+&emsp;[Recipes](recipes)  
 
 # Introduction
 
