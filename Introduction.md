@@ -6,6 +6,7 @@
 &emsp;[Import](#import)
 &emsp;[Content checks](#content-check)
 &emsp;[Convert](#convert)
+&emsp;[Test book version](#test-book-version)
 &emsp;[There’s more](#theres-more)
 [Notes](#notes)
 &emsp;[Buzzwords](#buzzwords)
@@ -40,6 +41,10 @@ Bookalope also checks your content for all sorts of spelling, typographical, and
 ### Convert
 
 And you’re all set! You can now download your book in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
+
+### Test book version
+
+By default and without charge, you can use all of the Bookalope tools for free and you can download a _test version_ of your book for free, too. That test version is a complete conversion of your book with only one caveat: Bookalope has shuffled the letters of random words and random words within a paragraph. While this ensures an almost exact result as the _full version_ of your book, the _test version_ is only useful for inspecting the final converted book that Bookalope produces.
 
 ### There’s more
 

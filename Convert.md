@@ -13,11 +13,7 @@
 
 You’ve made it to the final page of your document conversion! There’s not much left to do now other than selecting the file format that you’d like to download and have Bookalope build your final files.
 
-### Test version and full version
-
-By default, you can use all of the Bookalope tools for free and you can download a _test version_ of your book for free, too. That test version is a complete conversion of your book with one caveat: Bookalope has shuffled the letters of random words and random words within a paragraph. While this ensures an almost exact result as the _full version_ of your book, the _test version_ is only useful for inspecting the final converted book that Bookalope produces.
-
-In order to purchase the full version of your converted book, you need to assign a [Plan](profile-management/#plans) to this Bookflow. You can do that either on the [Books overview page](books-and-bookshelves/#books) or you can follow the instructions at the top of this page.
+We’ve already talked about the difference between the [test version and full version](introduction#test-book-version) of your book in the Introduction. Now, in order to purchase the full version of your converted book, you need to assign a [Plan](profile-management/#plans) to this Bookflow. You can do that either on the [Books overview page](books-and-bookshelves/#books) or you can follow the instructions at the top of this page.
 
 ### Page overview
 
