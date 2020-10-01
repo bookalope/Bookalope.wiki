@@ -37,7 +37,10 @@ At the top, you can select a set of rules that Bookalope uses for your document:
 
 We understand that these rulesets are far from complete and may not align with the typographical rules across all countries. If you need custom rules or if you’d like to expand these existing rulesets, you can [contact us](https://bookalope.net/contact.html).
 
-Underneath the ruleset selection, you will find a list of available dictionaries. Select the languages whose dictionary you’d like to use for your document in order to find spelling errors. If you don’t select any, then Bookalope won’t check any spelling. If you’d like us to add more dictionaries, [contact us](https://bookalope.net/contact.html).
+Underneath the ruleset selection, you will find more options that you can choose from:
+
+- **Check spelling**: Provided you have selected one or more languages in your [Bookflow’s metadata](web-application#bookflow-metadata) you can have Bookalope spell-check your document. This option is disabled if you haven’t selected a language.
+- **Check URLs**: Stay tuned for this one…
 
 Once you’ve selected the options for content checking, click the **Apply options** button and Bookalope will run your document through the checks you’ve selected. When done, it’ll update the document view below.
 

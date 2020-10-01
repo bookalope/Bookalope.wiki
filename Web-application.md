@@ -61,7 +61,7 @@ Clicking that icon takes you to the page where you can edit the metadata for the
 
 **Cover image**. In this section you manage your book’s cover image. For more details please take a look at our [_Book cover image_ recipe](recipes/#book-cover-image).
 
-**Metadata**. This section contains the central information about your book: its title, author, primary language, and so forth. If you’ve uploaded an ONIX3 file you will find that the information has already been filled in from the uploaded file.
+**Metadata**. This section contains the central information about your book: its title, author, languages used in your book, and so forth. If you’ve uploaded an ONIX3 file you will find that the information has already been filled in from the uploaded file. Note the _Language_ dropdown where you select the primary language of your book; in addition to that primary language, your book’s text may contain other languages and you can select them with the list in the _Other languages_ box. If you’d like us to add more languages, [contact us](https://bookalope.net/contact.html).
 
 **Accessibility information**. This section contains additional metadata that’s only useful for accessible ebooks. If your book is structured well and you supply appropriate alternative text for your images, then Bookalope is able to produce an accessible ebook. However, in some cases you might like to customize the default metadata. That’s what you can do here.
 
