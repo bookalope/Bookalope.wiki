@@ -48,7 +48,7 @@ When you work with many books from different people and publishers, it can get t
 
 <img src="img/bookshelf-new.jpg" width="50%" alt=""/>
 
-Enter a name for the bookshelf and a brief description of what it’s for, and then click the **Create bookshelf** button. If you’d rather not create a bookshelf then just click the **Back to My Books** link.
+Enter a name for the bookshelf and a brief, optional description of what it’s for, and then click the **Create bookshelf** button. If you’d rather not create a bookshelf then just click the **Back to My Books** link.
 
 # Managing Books and Bookshelves
 
