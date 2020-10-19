@@ -2,6 +2,7 @@
 
 [Introduction](#introduction)  
 [Managing the Table of Contents](#managing-the-table-of-contents)  
+&emsp;[Table of Contents and ebook navigation](#table-of-contents-and-ebook-navigation)  
 [Book cover image](#book-cover-image)  
 
 # Introduction
@@ -23,6 +24,12 @@ So, when you confirm the Structure on the page, Bookalope removes all **TOC item
 Also note that we have marked the paragraph _Table of Contents_ as chapter title and set its kind to “toc”, therewith telling Bookalope that the chapter it opens contains a TOC.
 
 And so, if Bookalope encounters a chapter that’s marked as “toc” but which does not contain a TOC, then Bookalope will insert one. Furthermore, if you export your document as an ebook and if your book does not contain a “toc” chapter then Bookalope will insert one (that’s because the ebook accessibility standard requires it).
+
+### Table of Contents and ebook navigation
+
+In addition to the TOC that’s visible to the user as part of the book, ebooks contain additional, internal navigation information. That navigation information is also constructed from the book’s headings information, but it contains _all_ headings — whether they’re visible in the book’s TOC or not.
+
+That means that while you can control whether a heading shows in the book’s TOC or on the page itself (see also [here](structure#paragraphs)), you _can not_ control the ebook’s internal navigation information. To ensure proper accessibility to all of your ebook’s content, Bookalope manages the internal navigation completely transparently for you!
 
 # Book cover image
 
