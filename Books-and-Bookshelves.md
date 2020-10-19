@@ -17,7 +17,7 @@ This is the “home page” of Bookalope’s web application; it’s the first p
 
 ### Create a new book
 
-In order to convert your document with Bookalope, you need to create a Book. Click the **Create a new book** button; this takes you to a page where you can enter the name for your new Book and the name for a single conversion run (the _Bookflow_). We’ll tend to the other book data (title, author, publisher, and more details) in a separate step. You can also go with the defaults that Bookalope uses, and change the names later.
+In order to convert your document with Bookalope, you need to create a Book. Click the **Create a new book** button; this takes you to a page where you can enter the name for your new Book and the name for a single conversion run (the _Bookflow_). We’ll tend to the other book data (title, author, publisher, and more details) in a separate step. You can also go with the defaults that Bookalope uses, and change the names later. If you’d like to sort this new book into one of your bookshelves then you can select one from the list of available shelves, too.
 
 <img src="img/book-new.jpg" width="50%" alt=""/>
 
