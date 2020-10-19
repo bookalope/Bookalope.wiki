@@ -40,6 +40,7 @@ We understand that these rulesets are far from complete and may not align with t
 Underneath the ruleset selection, you will find more options that you can choose from:
 
 - **Check spelling**: Provided you have selected one or more languages in your [Bookflow’s metadata](web-application#bookflow-metadata) you can have Bookalope spell-check your document. This option is disabled if you haven’t selected a language.
+- **Classify other languages**: Provided you have selected one or more “other” languages in your [Bookflow’s metadata](web-application#bookflow-metadata) you can have Bookalope classify the content of your book by the languages you selected. This is an advanced accessibility feature for ebook export, and it is disabled if no other languages are selected. After you apply this option to your document, Bookalope finds words that belong to any one of the selected other languages, and marks them. If a word belongs to more than one other language, Bookalope will show you that word as an issue which you can fix.
 - **Check URLs**: Stay tuned for this one…
 
 Once you’ve selected the options for content checking, click the **Apply options** button and Bookalope will run your document through the checks you’ve selected. When done, it’ll update the document view below.
@@ -64,7 +65,7 @@ If you click on the chapter heading or the `+` icon on the far right of the coll
 
 Now that your content has been structured and cleaned up, Bookalope will show you that structure using grey outlines around sections and paragraph contexts.
 
-Bookalope also highlights the issues it has found in orange. If you click on any of them a popup window opens with more details about the selected issue. The popup window also presents you with various fixes to the issue, which you can either apply by clicking the **Fix** button, or you can ignore the issue intentionally by clicking **Ignore**.
+Bookalope also highlights the issues it has found in orange. If you click on any of them a popup window opens with more details about the selected issue. The popup window also presents you with various fixes to the issue, which you can either apply by clicking the **Fix** button, or you can ignore the issue intentionally by clicking **Ignore**. Note that ignoring a language classification issue simply ignores that word and continues to treat it as part of the book’s primary language.
 
 ### Editing content
 
