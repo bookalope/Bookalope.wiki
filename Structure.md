@@ -188,13 +188,19 @@ Internal and external links are shown as blue text, whereas notes are shown with
 
 #### Page breaks
 
-If Bookalope detects a page break in your original document, then it preserves that break and displays it here. Remember that a _Chapter Title_ always opens a new page, so a page break before a _Chapter Title_ is redundant and automatically classified to be ignored and, thus, removed.
+If Bookalope detects an explicit page break in your original document, then it preserves that break and displays it here. Remember that a _Chapter Title_ always opens a new page, so a page break before a _Chapter Title_ is redundant and automatically classified to be ignored and, thus, removed.
 
 However, sometimes it’s necessary to keep a page break in which case Bookalope will translate that page break into a new _Chapter Title_:
 
 <img src="img/structure-break-dropdown.jpg" alt="" width="75%" />
 
 Select the **Chapter kind** to tell Bookalope more about the kind of chapter that the new _Chapter Title_ will open here. Optionally you can enter a title for the new chapter as well as manage whether that title ought to be listed in the TOC or whether it should be hidden. These options are the same as for the paragraph headings [above](#paragraphs).
+
+In addition to such explicit page breaks, documents like Word flow their content automatically across pages which results in _implicit_ page breaks. Bookalope recognizes these implicit page breaks and displays them as part of the text:
+
+<img src="img/structure-pagebreak.jpg" alt="" width="75%" />
+
+You will be able to work with page breaks on the [Content](content) page.
 
 #### Images
 
