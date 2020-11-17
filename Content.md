@@ -6,7 +6,7 @@
 [Your document](#your-document)  
 &emsp;[Key Shortcuts](#key-shortcuts)  
 &emsp;[Dragging chapters](#dragging-chapters)  
-&emsp;[Fixing issues](#fixing-issues)  
+&emsp;[Document overview](#document-overview)  
 &emsp;[Editing content](#editing-content)  
 [Done](#done)  
 
@@ -62,23 +62,61 @@ Every chapter on this page has a “drag handle” that you can use to rearrange
 
 Reordering chapters is particularly useful if your book contains parts, and you’d like to move chapters around: e.g. backmatter chapters like the _Epilogue_ out of the main narrative part.
 
-### Fixing issues
+### Document overview
 
-If you click on the chapter heading or the `+` icon on the far right of the collapsed title, Bookalope opens the entire chapter for you to review including all the highlighted issues  it has found.
+If you click on the chapter heading or the `+` icon on the far right of the collapsed title, Bookalope opens the entire chapter for you to review:
 
-<img src="img/content-issues.jpg" width="75%" alt=""/>
+<img src="img/content-overview.jpg" width="75%" alt=""/>
 
-Now that your content has been structured and cleaned up, Bookalope will show you that structure using grey outlines around sections and paragraph contexts.
+Now that your content has been structured and cleaned up, Bookalope will show you that structure using grey outlines around sections and paragraph contexts. This helps you orient yourself better within the cleaned-up and structured content of your book. And while Bookalope has chosen a default styling to present that content in a web browser, the styling you see here is not the final styling for your book!
 
-Bookalope also highlights the issues it has found in orange. If you click on any of them a popup window opens with more details about the selected issue. The popup window also presents you with various fixes to the issue, which you can either apply by clicking the **Fix** button, or you can ignore the issue intentionally by clicking **Ignore**. Note that ignoring a language classification issue simply ignores that word and continues to treat it as part of the book’s primary language.
+You will notice that Bookalope has highlighted various text portions using different background colors:
+
+- Orange are issues that Bookalope found when it checked the content of your books. Depending on the options you selected [above](#options), this includes spelling errors (i.e. a word wasn’t found in the dictionary) and a number of typographical details.
+- Page numbers are highlighted in a dimmed red.
+- Text notes are highlighted with a light blue background. These notes are either footnotes or endnotes, depending on the options you chose when you export your book on the [Convert](convert) page; for now, these are just simple textual notes.
+- If you’ve selected one or more secondary language(s) then text in a secondary language is highlighted in a subtle purple. If Bookalope wasn’t able to assign a language to any particular word then such a conflict becomes an orange issue; that can happen if a word like “color” is valid in e.g. English and Italian, or “also” is valid in German and English.
+- Finally, a [link or URL](https://en.wikipedia.org/wiki/URL) shows as blue and underlined text, much like you’d expect it on a website.
+
+So, this is how Bookalope presents the larger structure of your book and the inner structure of paragraphs. If you hover your mouse over any of these highlighted elements — issues, links, text in a secondary language — then Bookalope shows a tooltip with more information.
 
 ### Editing content
 
-You may decide that you’d like to edit the text of a paragraph slightly, rearrange it, or modify it in some other way. To do so, simply double-click on a paragraph:
+Bookalope wasn’t designed to be a fully featured text editor, but we do want to fix the occasional issue and often times we want to make smaller tweaks and adjustments to the text content of our book.
+
+For that purpose, Bookalope offers a simple paragraph editor. Just click on any heading or paragraph to start editing:
 
 <img src="img/content-edit.jpg" width="75%" alt=""/>
 
-You can now edit the paragraph’s content. Hit **Enter** to commit the changes to the server, or hit **Escape** or click outside of the paragraph to abort the edit and to restore the original content of the paragraph.
+You can move the cursor around within the paragraph, and edit content at will. Whenever you click outside of the edited paragraph or skip to the next one (see below) then Bookalope writes your edits to the server. This takes only a moment, though.
+
+As you move the cursor into inner paragraph elements like emphasized text, notes, and others you will notice a _Cursor Toolbox_ popping up right above your cursor. Currently, that toolbox contains only a single button: an **Eraser** that removes the element’s markup (e.g. the “emphasized”) from the text.
+
+A few more things you can do:
+
+- Hit <kbd>Enter</kbd> anywhere in a paragraph to split the paragraph into two. If you hit <kbd>Enter</kbd> at the beginning/end of the current paragraph then Bookalope inserts a new and empty paragraph before/after the current one. Note that the new paragraph inherits the features of the current one, i.e. if you split a list item you will insert a new list item; if you split a simple paragraph you will insert another simple paragraph; and so on. Note also that you _can’t_ split headings!
+- Hit <kbd>Shift</kbd> + <kbd>Enter</kbd> to insert a line break.
+- To merge two neighboring paragraphs, you can move the cursor to the very start of a paragraph and hit the <kbd>Backspace</kbd> key to merge it with its previous neighbor, or move the cursor to the very end of a paragraph and hit the <kbd>Delete</kbd> key to merge the next neighbor with the current paragraph.
+- You can move from one editable paragraph to the next by using the cursor <kbd>Down</kbd> and <kbd>Up</kbd> keys.
+
+Using text selections, however, we can do _much_ more with our paragraph text! Try it out: double-click on a word or select a text portion with your mouse or press the <kbd>Shift</kbd> key while moving the text cursor to create a text selection. The _Selection Toolbox_ pops open and it contains a bunch of very useful buttons:
+
+<img src="img/content-edit-selection-toolbox.jpg" width="75%" alt=""/>
+
+The purpose of these buttons is to _add_ markup into the text (essentially giving you something to remove using the **Eraser** button from the _Cursor Toolbox_). From left to right, the buttons do the following:
+
+- Add a **Strong Emphasis** to the selected text; and
+- Add a normal **Emphasis** to the selected text.
+- Turn the selected text into a **Note** which, when converting your book, can be exported as a footnote or an endnote.
+- Add **Language** markup to the selected text. This option is only available if you’ve selected one or more secondary languages for this Bookflow.
+
+There is one button that shows only if you’ve selected _numbers only_, and that button marks up that selected number as a **Page Break** relating to the print book’s page:
+
+<img src="img/content-edit-selection-toolbox-pagebreak.jpg" width="75%" alt=""/>
+
+Alas, the toolbox shows only for selections that can be wrapped safely into markup. For example, if you were to select text that partially covers a link then no toolbox shows because Bookalope won’t allow you to break apart the link’s markup.
+
+Furthermore, buttons within the toolbox depend on the selected text. For example, if you’ve selected text inside of a note then the **Note** button won’t be available.
 
 # Done
 
