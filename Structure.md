@@ -5,6 +5,7 @@
 &emsp;[Page overview](#page-overview)  
 [Import options](#import-options)  
 [Your document](#your-document)  
+&emsp;[Key Shortcuts](#key-shortcuts)  
 &emsp;[Document Views](#document-views)  
 &emsp;[Bulk-selecting elements](#bulk-selecting-elements)  
 &emsp;[Dragging elements](#dragging-elements)  
@@ -51,6 +52,10 @@ The _Your document_ section occupies most of the Structure page, and is the most
 
 But first, let’s review some useful keyboard shortcuts that make working through your document much easier.
 
+### Key shortcuts
+
+To navigate this page with more ease, you can press <kbd>T</kbd> to jump to the top of the page, and <kbd>B</kbd> to jump to the bottom of the page.
+
 ### Document views
 
 A _Document view_ allows you to filter out content that’s not immediately relevant for what you’re working on. For example, to review all images you can either scroll through your entire document and try to find the images, or you can switch into the **Image view** and filter out everything else.
@@ -59,11 +64,11 @@ A _Document view_ allows you to filter out content that’s not immediately rele
 
 The Structure page offers five different views, each of which can be entered using a dedicated key:
 
-- **Normal View**: No filter is applied in this view and all elements in your document are visible. Use the `A` key to enter this view.
-- **Images View**: This view shows all images of your document, including their captions (if they’ve been labeled accordingly). Use the `I` key to enter this view.
-- **Selected Elements View**: [Bulk-selecting elements](#bulk-selecting-elements) can be very useful when working with paragraphs of the same type that are scattered across your document. This view filters everything but the currently selected elements. Use the `S` key to enter this view.
-- **Empty Paragraphs View**: By default, Bookalope ignores empty paragraphs which may not be intended. So, this view shows you all empty paragraphs (if any) and filters the rest. Use the `E` key to enter this view.
-- **Headings View**: The larger structure of a document is important for generating the TOC and for accessibility. This view shows only heading elements and filters out everything else. Use the `H` key to enter this view.
+- **Normal View**: No filter is applied in this view and all elements in your document are visible. Use the <kbd>A</kbd> key to enter this view.
+- **Images View**: This view shows all images of your document, including their captions (if they’ve been labeled accordingly). Use the <kbd>I</kbd> key to enter this view.
+- **Selected Elements View**: [Bulk-selecting elements](#bulk-selecting-elements) can be very useful when working with paragraphs of the same type that are scattered across your document. This view filters everything but the currently selected elements. Use the <kbd>S</kbd> key to enter this view.
+- **Empty Paragraphs View**: By default, Bookalope ignores empty paragraphs which may not be intended. So, this view shows you all empty paragraphs (if any) and filters the rest. Use the <kbd>E</kbd> key to enter this view.
+- **Headings View**: The larger structure of a document is important for generating the TOC and for accessibility. This view shows only heading elements and filters out everything else. Use the <kbd>H</kbd> key to enter this view.
 
 Note that pressing the same key twice toggles the same view on and off: it switches between a view and the entire document (the Normal View).
 
@@ -75,9 +80,9 @@ Every paragraph and page break in your document has a checkbox next to it which 
 
 There are three ways of creating a selection:
 
-- **Manual selection**: By default, selecting one element will deselect the current selection. Hold the `Command` key (`Windows` key) to _add_ more elements to the current selection.
-- **Selecting based on styling**: Every paragraph in your document has a set of style properties (e.g. font and size, weight, color, margins, and more) which serves as the basis for structural classification. Hold down the `Alt` key when clicking a single paragraph and Bookalope will select all paragraphs with the exact same style properties. Like with the manual selection, by also holding down the `Command` key you’ll _add_ to the current selection rather than replacing it.
-- **Range of consecutive elements**: If you select a paragraph and then hold down `Shift` while selecting a second one, Bookalope selects all paragraphs in between those two, effectively selecting a range. Here, too, hold down the `Command` key to _add_ to the current selection rather than replacing it.
+- **Manual selection**: By default, selecting one element will deselect the current selection. Hold the <kbd>Command ⌘</kbd> key on Mac (<kbd>Windows ⊞</kbd> key on Windows) to _add_ more elements to the current selection.
+- **Selecting based on styling**: Every paragraph in your document has a set of style properties (e.g. font and size, weight, color, margins, and more) which serves as the basis for structural classification. Hold down the <kbd>Alt</kbd> key when clicking a single paragraph and Bookalope will select all paragraphs with the exact same style properties. Like with the manual selection, by also holding down the <kbd>Command ⌘</kbd> key you’ll _add_ to the current selection rather than replacing it.
+- **Range of consecutive elements**: If you select a paragraph and then hold down <kbd>Shift</kbd> while selecting a second one, Bookalope selects all paragraphs in between those two, effectively selecting a range. Here, too, hold down the <kbd>Command ⌘</kbd> key to _add_ to the current selection rather than replacing it.
 
 ### Dragging elements
 

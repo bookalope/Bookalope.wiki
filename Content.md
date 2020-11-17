@@ -4,6 +4,7 @@
 &emsp;[Page overview](#page-overview)  
 [Options](#options)  
 [Your document](#your-document)  
+&emsp;[Key Shortcuts](#key-shortcuts)  
 &emsp;[Dragging chapters](#dragging-chapters)  
 &emsp;[Fixing issues](#fixing-issues)  
 &emsp;[Editing content](#editing-content)  
@@ -48,6 +49,10 @@ Once you’ve selected the options for content checking, click the **Apply optio
 # Your document
 
 In this section Bookalope presents the structured document to you, with all chapters collapsed to their headers. As you hover your mouse over any of the chapter headings, you’ll also see the chapter kind information.
+
+### Key shortcuts
+
+To navigate this page with more ease, you can press <kbd>T</kbd> to jump to the top of the page and <kbd>B</kbd> to jump to the bottom of the page; and use <kbd>E</kbd> to expand all collapsed Chapters and <kbd>C</kbd> to collapse all currently expanded Chapters.
 
 ### Dragging chapters
 
