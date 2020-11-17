@@ -213,7 +213,10 @@ Let’s take a closer look at these different labels:
 - **Image**: This label is for normal images that show up as images in your book (with or without captions).
 - **Decorator**: By marking an image as a _Decorator_ you tell Bookalope to treat this image as a visual embellishment that has no further meaning in the context of your book. Thus, Bookalope won’t require an alternative text for that image anymore.
 - **Separator**: Similarly to a _Separator_ paragraph, some images are used to illustrate a narrative break. A [fleuron](https://en.wikipedia.org/wiki/Fleuron_(typography)) or other ornaments are commonly used, and this option allows you to mark the image as a separator.
-- **Replace with text**: Allows you to remove an image completely and replace it with just text. This is particularly useful if an image is used as a chapter heading, or in similar cases.
+- **Replace with…**: These options allow you to remove an image completely and replace it with a textual element. Using the dropdown box, you can specify more details for that new textual element; however, it’s important to note that you can edit the new text with more flexibility on the [Content](content) page:
+  - _Heading_: Replace the image with a heading; this is particularly useful if an image is used as a chapter heading and should be replaced with actual text to improve accessibility of the exported file.
+  - _Paragraph_: Replace the image with a paragraph. Like above, you can assign a label (e.g. “Poem”) to the new paragraph.
+  - _Table_: If you want to replace an image with a table, editing the table becomes a little finicky because you can only specify the dimensions of the table here, and edit the content on the next page. However, all table options listed [below](#tables) are available, too.
 - **Ignore**: Ignores and removes the image entirely.
 
 As with paragraphs and page breaks, images also have a dropdown box that you can use to add information and to tweak the image itself.
