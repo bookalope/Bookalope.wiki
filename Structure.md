@@ -160,7 +160,9 @@ Even simpler is the dropdown for a normal _Paragraph_:
 
 <img src="img/structure-par-dropdown.jpg" alt="" width="75%" />
 
-Similarly to the different section headings you can check the **Insert chapter break before** option in order to open a new chapter right before this paragraph.
+Similarly to the different section headings you can check the **Insert chapter break before** option in order to open a new chapter right before this paragraph. Selecting the checkbox adds more fields to enter further information about the newly inserted chapter break:
+
+<img src="img/structure-par-dropdown-more.jpg" alt="" width="75%" />
 
 #### Paragraph inline elements
 
