@@ -1,6 +1,7 @@
 ![Bookalope logo.](https://bookalope.net/img/bookalope-logo-black.png)
 
 [Home](home)  
+[A Complete Example](complete-example)  
 [Introduction](introduction)  
 [Using Bookalope](using-bookalope)  
 &emsp;[Account Setup](account-setup)  

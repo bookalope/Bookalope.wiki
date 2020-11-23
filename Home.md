@@ -1,11 +1,14 @@
 Hello! Welcome to Bookalope. This manual will guide you through the basics of using Bookalope for your ebook conversion, print book design projects, and it points you to the more technical documentation of integrating the Bookalope tools into your existing publishing workflow.
 
-You can start at the [Introduction](introduction) with a quick run-down on what Bookalope is and how it works, or skip ahead to [Using Bookalope](using-bookalope) if you’ve got that part covered. The [Glossary](glossary) is your go-to section for key terms and definitions if you’re feeling a bit stuck, and don’t forget to check out the [Youtube channel](https://www.youtube.com/channel/UCCxR_k6G06qEAj3IjZ9AcoQ) for visual backup! If you’re unsure about something then just head down to [Frequently Asked Questions](https://bookalope.net/support.html#faq) so you can get back on track again. And finally, if you need a little more information or want to send your feedback, scroll to [Contact Info](https://bookalope.net/contact.html) for email and social media links.
+Let’s jump right in and walk through [a complete example of a book conversion](complete-example)! That’ll give you a sense for how the Bookalope tools work, although we’ll only scratch the surface during this brief tutorial.
+
+After that, you probably want to dive deeper. You can start at the [Introduction](introduction) with a quick run-down on what Bookalope is and how it works, or skip ahead to [Using Bookalope](using-bookalope) if you’ve got that part covered. The [Glossary](glossary) is your go-to section for key terms and definitions if you’re feeling a bit stuck, and don’t forget to check out the [Youtube channel](https://www.youtube.com/channel/UCCxR_k6G06qEAj3IjZ9AcoQ) for visual backup! If you’re unsure about something then just head down to [Frequently Asked Questions](https://bookalope.net/support.html#faq) so you can get back on track again. And finally, if you need a little more information or want to send your feedback, scroll to [Contact Info](https://bookalope.net/contact.html) for email and social media links.
 
 # Table of Contents
 
 You can jump into our manual here and make your way down through the different topics, or use the navigation menu to the right (or at the bottom) for a complete overview.
 
+ - [A complete example](complete-example)<br>To give you a sense of how the Bookalope tools work, here’s a complete example of a book conversion.
  - [Introduction](introduction)<br>An overview of and introduction to Bookalope.
  - [Using Bookalope](using-bookalope)<br>This is where the magic happens, and we’ll dive into all the details here.
  - [Pricing](https://bookalope.net/pricing.html)<br>Different users have different pricing needs. We strive to accommodate yours with our three different pricing tiers. This page gives you more information about these three tiers.
