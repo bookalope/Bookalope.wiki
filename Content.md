@@ -72,11 +72,11 @@ Now that your content has been structured and cleaned up, Bookalope will show yo
 
 You will notice that Bookalope has highlighted various text portions using different background colors:
 
-- Orange are issues that Bookalope found when it checked the content of your books. Depending on the options you selected [above](#options), this includes spelling errors (i.e. a word wasn’t found in the dictionary) and a number of typographical details.
-- Page numbers are highlighted in a dimmed red.
-- Text notes are highlighted with a light blue background. These notes are either footnotes or endnotes, depending on the options you chose when you export your book on the [Convert](convert) page; for now, these are just simple textual notes.
-- If you’ve selected one or more secondary language(s) then text in a secondary language is highlighted in a subtle purple. If Bookalope wasn’t able to assign a language to any particular word then such a conflict becomes an orange issue; that can happen if a word like “color” is valid in e.g. English and Italian, or “also” is valid in German and English.
-- Finally, a [link or URL](https://en.wikipedia.org/wiki/URL) shows as blue and underlined text, much like you’d expect it on a website.
+- Orange are issues that Bookalope found when it checked the content of your books. Depending on the options you selected [above](#options), this includes spelling errors (i.e. a word wasn’t found in the dictionary) and a number of typographical details.<br><img src="img/content-inline-issue.jpg" width="75%" alt=""/>
+- Page numbers are highlighted in a dimmed red.<br><img src="img/content-inline-pagebreak.jpg" width="75%" alt=""/>
+- Text notes are highlighted with a light blue background. These notes are either footnotes or endnotes, depending on the options you chose when you export your book on the [Convert](convert) page; for now, these are just simple textual notes.<br><img src="img/content-inline-notes.jpg" width="75%" alt=""/>
+- If you’ve selected one or more secondary language(s) then text in a secondary language is highlighted in a subtle purple. If Bookalope wasn’t able to assign a language to any particular word then such a conflict becomes an orange issue; that can happen if a word like “color” is valid in e.g. English and Italian, or “also” is valid in German and English.<br><img src="img/content-inline-language.jpg" width="75%" alt=""/>
+- Finally, a [link or URL](https://en.wikipedia.org/wiki/URL) shows as blue text and it underlines as you hover your mouse over it, much like you’d expect it on a real website.<br><img src="img/content-inline-link.jpg" width="75%" alt=""/>
 
 So, this is how Bookalope presents the larger structure of your book and the inner structure of paragraphs. If you hover your mouse over any of these highlighted elements — issues, links, text in a secondary language — then Bookalope shows a tooltip with more information.
 
