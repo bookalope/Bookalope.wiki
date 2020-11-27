@@ -189,13 +189,17 @@ Internal and external links are shown as blue text, whereas notes are shown with
 
 #### Page breaks
 
-If Bookalope detects an explicit page break in your original document, then it preserves that break and displays it here. Remember that a _Chapter Title_ always opens a new page, so a page break before a _Chapter Title_ is redundant and automatically classified to be ignored and, thus, removed.
+If Bookalope detects an explicit page break in your original document, then it preserves that page break and displays it here. Remember that a _Chapter Title_ always opens a new page, and therefore a page break before a _Chapter Title_ is redundant and is automatically classified to be ignored and later removed.
 
-However, sometimes it’s necessary to keep a page break in which case Bookalope will translate that page break into a new _Chapter Title_:
+However, sometimes it’s necessary to keep a page break in which case Bookalope allows you to translate that page break into a heading:
+
+<img src="img/structure-break-labels.jpg" alt="" width="25%" />
+
+For every heading you can enter a title text as well as manage whether that title ought to be listed in the TOC or whether it should be hidden from the reader. These options are the same as for the paragraph headings [above](#paragraphs):
 
 <img src="img/structure-break-dropdown.jpg" alt="" width="75%" />
 
-Select the **Chapter kind** to tell Bookalope more about the kind of chapter that the new _Chapter Title_ will open here. Optionally you can enter a title for the new chapter as well as manage whether that title ought to be listed in the TOC or whether it should be hidden. These options are the same as for the paragraph headings [above](#paragraphs).
+If you’ve selected a _Chapter Title_ then you can also select the **Chapter kind** to tell Bookalope more about the kind of chapter that the new _Chapter Title_ will open here.
 
 In addition to such explicit page breaks, documents like Word flow their content automatically across pages which results in _implicit_ page breaks. Bookalope recognizes these implicit page breaks and displays them as part of the text:
 
