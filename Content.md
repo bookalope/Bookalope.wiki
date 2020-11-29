@@ -111,7 +111,7 @@ The purpose of these buttons is to _add_ markup into the text (essentially givin
 - Add a **Strong Emphasis** to the selected text; and
 - Add a normal **Emphasis** to the selected text.
 - Turn the selected text into a **Note** which, when converting your book, can be exported as a footnote or an endnote.
-- Add **Language** markup to the selected text. This option is only available if you’ve selected one or more secondary languages for this Bookflow.
+- Add **Language** markup to the selected text. This option is only available if you’ve selected one or more secondary languages for this Bookflow. (Take a look at our [_Managing multiple languages_ recipe](recipes#managing-multiple-languages) for more details.)
 
 There is one button that shows only if you’ve selected _numbers only_, and that button marks up that selected number as a **Page Break** relating to the print book’s page:
 

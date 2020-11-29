@@ -4,6 +4,7 @@
 [Managing the Table of Contents](#managing-the-table-of-contents)  
 &emsp;[Table of Contents and ebook navigation](#table-of-contents-and-ebook-navigation)  
 [Book cover image](#book-cover-image)  
+[Managing multiple languages](#managing-multiple-languages)  
 
 # Introduction
 
@@ -44,3 +45,24 @@ You can manage the book cover image of every Bookflow through its metadata page:
 Here, you can browse for a local file to update the existing cover image, or you can click the **Picture** icon to have Bookalope [generate a cover image](https://github.com/mgiraldo/tenprintcover-py) for you (the text _Generate cover image_ will be displayed). However, if you don’t want a book cover image at all for your book, click the **Trashcan** icon.
 
 By default, Bookalope takes care of the cover image’s alternative text. If you enter a text here, though, Bookalope will use your text instead.
+
+# Managing multiple languages
+
+A book’s _primary language_ is the language the book is written in, and often times it’s the only language used throughout the book. Every so often, though, you may have to work with a books which contains text passages in another, a _secondary language_, and it is important to treat those text passages with care.
+
+Bookalope is able to detect, check, and mark up phrases in one or more secondary language to improve accessibility of the generated ebook and to fine-tune content checking. To enable multiple languages for your book, navigate to the [Bookflow’s metadata](web-aplication#bookflow-metadata) and specify all languages that are used in the book:
+
+<img src="img/recipes-language-meta.jpg" alt="" width="75%" />
+
+Select the book’s _primary language_ from the dropdown **Language**, and all _secondary languages_ from the  **Other languages** list below.
+
+Now that you’ve set up your languages for the book, work your way to the [Content](content#options) page. There, under the _More options_ section you find two settings:
+
+<img src="img/recipes-language-options.jpg" alt="" width="75%" />
+
+- **Check spelling**: Enable spell checking using the dictionaries of _all_ selected languages — the book’s primary language as well as all of its secondary languages. With spell checking enabled, Bookalope highlights words that it can’t find in any of the dictionaries as “Misspelled or unknown word”.<br> <img src="img/recipes-language-issue.jpg" alt="" width="75%" />
+- **Classify other languages**: By enabling this option you ask Bookalope to find and mark up words, phrases, and sentences that are in any one of the secondary languages. To improve coverage (and to avoid fragmenting markup too much) Bookalope makes conservative attempts to consolidate words and phrases as much as possible.<br> <img src="img/recipes-language-other.jpg" alt="" width="75%" />
+
+You can enable and disable these two options independently as you need. Of course, you can fix misspelled words and add, modify, remove language markup on the Content page; find out more details on the content editor [here](content#editing-content).
+
+There’s one caveat you need to be aware of, though. If you’ve enabled more than one secondary language for your book and if the same word (e.g. “also”) exists in multiple languages (e.g. “also” is an English _and_ a German word) then Bookalope will mark up this issue for your review if it can’t make a reasonably safe guess as to which language a word belongs to.
