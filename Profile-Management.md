@@ -27,7 +27,7 @@ Click on the **Billing** menu item to navigate to your Billing page. If you have
 
 You can always delete your billing information by following the **Delete Credit Card Information** link, which only shows if you have entered your billing information already.
 
-Please note that Bookalope _never_ stores your credit card and billing information. Instead, that information and all buying transactions are handled through [Stripe](https://stripe.com/).
+Please note that Bookalope _never_ stores your credit card and billing information. Instead, that information and all purchases and transactions are handled through [Stripe](https://stripe.com/).
 
 # Plans
 

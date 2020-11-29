@@ -58,7 +58,7 @@ Before we get started, we wanted to share a few general thoughts and notes about
 
 We live in a world of buzzwords, all vying for our attention. Some of the buzzwords used in publishing are _born accessible_, _linear_ or _single-source workflows_, _digital-first publishing_, or _XML workflows_.
 
-At Bookalope we just want to create beautiful books. But if you’d ask about our workflow approach then we’d tell you that by design Bookalope implements all of these buzzwords. If you want to learn more then please [watch your presentation](https://www.youtube.com/watch?v=iriRUaaLmRA) at the [2020 Digital Publishing Summit](https://www.edrlab.org/events/digital-publishing-summit-2020/).
+At Bookalope we just want to create beautiful books. But if you’d ask about our workflow approach then we’d tell you that by design Bookalope implements all of these buzzwords. If you want to learn more then please [watch our presentation](https://www.youtube.com/watch?v=iriRUaaLmRA) at the [2020 Digital Publishing Summit](https://www.edrlab.org/events/digital-publishing-summit-2020/).
 
 ### What if…
 

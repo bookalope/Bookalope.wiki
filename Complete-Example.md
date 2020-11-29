@@ -14,7 +14,7 @@ If you want you can sort the book into an existing bookshelf, too. Then click th
 
 Select the file you’d like to upload to Bookalope. That can be a Word document or a file in a similar file format like OpenOffice or Apple Pages or an older RTF file, etc.; you can also upload an existing ebook in EPUB format. Click **Upload file and Continue**, and take a short coffee break while Bookalope does all the heavy lifting for you…
 
-When Bookalope has finished cleaning up and analyzing the structure of your book, it takes you to the [Structure](structure) page where that shows your processed book. The page may look complicated at first, but the purpose of it is simple:
+When Bookalope has finished cleaning up and analyzing the structure of your book, it takes you to the [Structure](structure) page which shows your processed book rendered as genuinely as possible to the original. The page may look complicated at first, but the purpose of it is simple:
 
 - Check and review that Bookalope understood the structure of your book correctly; and
 - Tweak the structure classification if necessary; and

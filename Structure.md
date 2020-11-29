@@ -75,7 +75,7 @@ Note that pressing the same key twice toggles the same view on and off: it switc
 
 ### Bulk-selecting elements
 
-Every paragraph and page break in your document has a checkbox next to it which you can check and uncheck. The purpose of the checkbox is to create a selection of multiple elements based on different properties. Any change to a selected element then cascades to all elements in that selection.
+Every paragraph, page break, and image in your document has a checkbox next to it which you can check and uncheck. The purpose of the checkbox is to create a selection of multiple elements based on different properties. Any change to a selected element then cascades to all elements in that selection.
 
 <img src="img/structure-checkbox.jpg" width="75%" alt=""/>
 
@@ -173,7 +173,7 @@ So far we’ve talked about managing the paragraph itself, but we haven’t disc
 
 If you move your mouse pointer over the paragraph content, Bookalope will show you details for text portions whose style deviates from the paragraph’s style. These styling deviations may have structural significance, or they may be relics from editing or unintended remnants of pasting text from another source.
 
-Notice the bold letter “i” next to every text portion with a style deviation. It’s short for “information” and if you hover your mouse over it then Bookalope will show more information about that particular text portion.
+Notice the bold letter “**i**” next to every text portion with a style deviation. It’s short for “information” and if you hover your mouse over it then Bookalope will show more information about that particular text portion.
 
 As with paragraphs, you can review how Bookalope has interpreted these style changes and you can make adjustments if necessary. For example, if a text portion uses italicized text and the paragraph’s styling does not then Bookalope will label that text portion as _Emphasized text_. Other labels are _Normal text_ or _Strong text_, and _Small-caps text_.
 
@@ -183,7 +183,7 @@ Similarly to style changes, Bookalope shows line breaks as red [pilcrows](https:
 
 If you turn a line break into a _New paragraph_ then that new paragraph will receive the same label as the original one.
 
-If a paragraph contains multiple inline elements, then you can also bulk-change these inline elements all at once! If you press the `Alt` key while making a selection for a single style change (or line break) then that change will cascade to _all_ style changes (or line breaks) in the same paragraph. **Important**: due to how browsers implement their select elements, please press the `Alt` key _before_ you click the select and release it _after_ you’ve made your selection.
+If a paragraph contains multiple inline elements, then you can also bulk-change these inline elements all at once! If you press the <kbd>Alt</kbd> key while making a selection for a single style change (or line break) then that change will cascade to _all_ style changes (or line breaks) in the same paragraph. **Important**: due to how browsers implement their select elements, please press the <kbd>Alt</kbd> key _before_ you click the select and release it _after_ you’ve made your selection.
 
 Internal and external links are shown as blue text, whereas notes are shown with a blue outline and a light-blue background.
 
