@@ -7,6 +7,7 @@
 &emsp;[Key Shortcuts](#key-shortcuts)  
 &emsp;[Dragging chapters](#dragging-chapters)  
 &emsp;[Document overview](#document-overview)  
+&emsp;[Highlighted content](#highlighted-content)  
 &emsp;[Editing content](#editing-content)  
 [Done](#done)  
 
@@ -69,6 +70,8 @@ If you click on the chapter heading or the `+` icon on the far right of the coll
 <img src="img/content-overview.jpg" width="75%" alt=""/>
 
 Now that your content has been structured and cleaned up, Bookalope will show you that structure using grey outlines around sections and paragraph contexts. This helps you orient yourself better within the cleaned-up and structured content of your book. And while Bookalope has chosen a default styling to present that content in a web browser, the styling you see here is not the final styling for your book!
+
+### Highlighted content
 
 You will notice that Bookalope has highlighted various text portions using different background colors:
 
