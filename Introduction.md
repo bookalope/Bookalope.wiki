@@ -20,6 +20,8 @@ Bookalope is a time-efficient and budget-conscious solution to your workflow nee
 
 # Content and presentation
 
+At the core of Bookalope is the _strict separation of content from its presentation_.
+
 In our workshop at the [2020 Digital Publishing Summit](https://www.edrlab.org/events/digital-publishing-summit-2020/) we dove deep into the importance of separating the content of your book from its presentation; you can watch the full video [here](https://www.youtube.com/watch?v=iriRUaaLmRA). Working efficiently with Bookalope means working primarily with the content of your book—as _separate_ from the content’s later presentation using various export file formats. For example, generating an accessible, reflowable, and responsive ebook requires different presentation rules of your book’s content than generating a print-ready book for a fixed page size and font settings.
 
 Traditionally, it’s the book designer’s job to take a book and design a print representation of the book’s content following the specifications of a publishing house. She’ll express the structure of the content using different fonts and sizes, design headings, main text, spacing, and controlling how text flows across pages and around images. As a result, we’ve become very familiar with noticing the _visually designed_ content of a book.
@@ -32,15 +34,15 @@ Analyzing and converting a book manuscript with Bookalope consists of three step
 
 ### Import
 
-Upload your manuscript. Bookalope’s AI then analyzes the book’s structure and runs your book through an initial cleanup. You review the structure, enrich it with more information (optional), and select more clean-up options to further improve your book.
+**Separate your book’s content from its original visual presentation, and structure it.**<br>Upload your manuscript. Bookalope’s AI then analyzes the book’s structure and runs your book through an initial cleanup. You review the structure, enrich it with more information (optional), and select more clean-up options to further improve your book.
 
 ### Content checks
 
-Bookalope also checks your content for all sorts of spelling, typographical, and punctuation issues which you’re free to fix or ignore. If needed you can still make minor edits to your book, to give it that last perfect polish.
+**Finalize and perfect your book’s content.**<br>Bookalope also checks your content for all sorts of spelling, typographical, and punctuation issues which you’re free to fix or ignore. If needed you can still make minor edits to your book, to give it that last perfect polish.
 
 ### Convert
 
-And you’re all set! You can now download your book in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
+**Add visual presentation and styling to your book’s content, and export.**<br>And you’re all set! You can now download your book in your preferred format, e.g. valid and accessible ebook formats, accessible PDF for print, structured InDesign as a foundation for your professional book design, or several other XML formats to fit your existing XML production flow.
 
 ### Test book version
 

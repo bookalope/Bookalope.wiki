@@ -25,7 +25,7 @@ This section covers creating and managing your new account, and organizing your 
 
 With Bookalope, everything revolves around a _Bookflow_: the conversion of a single file from start to finish. As the same book can sometimes go through multiple iterations of editing, or over time you decide to publish a new edition, Bookalope helps you to consolidate these multiple conversions (the Bookflows) into a single [Book](https://github.com/jenstroeger/Bookalope/wiki/books-and-bookshelves#manage-a-book-and-its-bookflows).
 
-A Bookflow consists of several steps, and we’ll explore these in detail later. In short, the steps are as follows:
+A Bookflow consists of several steps that closely reflect Bookalope’s core principle of [working with content _separately_ from the content’s presentation](introduction#content-and-presentation). We’ll explore these steps in detail later; in short, they are as follows:
 
  1. **Upload**: Here, you upload your book.
  2. **Structure**: Once uploaded, Bookalope lets you review the structure of your book and you can make adjustments if needed.
