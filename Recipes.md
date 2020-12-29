@@ -5,6 +5,7 @@
 &emsp;[Table of Contents and ebook navigation](#table-of-contents-and-ebook-navigation)  
 [Book cover image](#book-cover-image)  
 [Managing multiple languages](#managing-multiple-languages)  
+[Footnotes and Endnotes](#footnotes-and-endnotes)  
 
 # Introduction
 
@@ -66,3 +67,37 @@ Now that you’ve set up your languages for the book, work your way to the [Cont
 You can enable and disable these two options independently as you need. Of course, you can fix misspelled words and add, modify, remove language markup on the Content page; find out more details on the content editor [here](content#editing-content).
 
 There’s one caveat you need to be aware of, though. If you’ve enabled more than one secondary language for your book and if the same word (e.g. “also”) exists in multiple languages (e.g. “also” is an English _and_ a German word) then Bookalope will mark up this issue for your review if it can’t make a reasonably safe guess as to which language a word belongs to.
+
+# Footnotes and Endnotes
+
+Some books contain additional [notes](https://en.wikipedia.org/wiki/Note_(typography)) that are placed either at the bottom, the footer of a page (a “footnote”), in the side margin of a page (a “sidenote”), or at the end of a chapter or of the book (so-called “endnotes”).
+
+Bookalope shows notes with a blue background directly inlined into the text to which they’re associated:
+
+<img src="img/recipes-notes-note.jpg" alt="" width="75%" />
+
+### Importing notes
+
+When you upload a document, Bookalope does its best to understand the notes in your document — footnotes and endnotes — and it tries to imports them as proper notes. Sometimes, however, it is difficult for Bookalope to determine with certainty that a paragraph is, in fact, intended to be a note. In that case, Bookalope labels the supposed note paragraph as such:
+
+<img src="img/recipes-notes-structure.jpg" alt="" width="75%" />
+
+A paragraph that is labeled as a “Note” is imported as a note if it’s properly linked in both directions, i.e. if there is a link _to_ the note paragraph and if that note paragraph starts with a link _back to_ the original link. If that is not the case, then Bookalope currently considers the “Note” label as moot and treats the paragraph as plain text. (This bi-directional link constraint may be too strict, and we may loosen it in the future.)
+
+Note that importing a paragraph as a note _moves and inlines_ that paragraph into the text which references the note paragraph in the first place. Therefore, you may consider labeling an “Endnotes” section header as “Ignore” to make sure that the header isn’t left dangling when all of its notes have been inlined.
+
+### Adding and editing notes
+
+If a note wasn’t imported correctly or if you’d like to add a new note to your text, then you can do so in our [content editor](content#editing-content) on the [Content](content) page:
+
+<img src="img/recipes-notes-edit.jpg" alt="" width="75%" />
+
+Simply add the note’s text into the paragraph, select the text to highlight it, and then click the “Note” icon to turn the selected text into a proper note.
+
+### Exporting notes
+
+When you export your book you can choose whether you’d like to export the notes in your book as footnotes or endnotes:
+
+<img src="img/recipes-notes-convert.jpg" width="75%" alt=""/>
+
+Depending on the export file format, Bookalope ensures that your notes are properly styled and accessible.
