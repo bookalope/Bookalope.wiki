@@ -62,7 +62,7 @@ At Bookalope we just want to create beautiful books. But if you’d ask about ou
 
 ### What if…
 
-And finally, let’s tease you with a few ideas of what intelligent publishing tools could do. So, how would you change your work with books if you could…
+And finally, let’s give you a few ideas of what intelligent publishing tools _could_ do for you. For example, what would you change if the tools you’re using in your production workflow or how you design and create books could:
 
 - fix and update your existing backlog of old, even invalid ebooks automatically?
 - optimize ebook markup?

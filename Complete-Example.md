@@ -18,7 +18,7 @@ When Bookalope has finished cleaning up and analyzing the structure of your book
 
 - Check and review that Bookalope understood the structure of your book correctly; and
 - Tweak the structure classification if necessary; and
-- Add some more information if you wish.
+- Add more information if you wish.
 
 <img src="img/structure-example.jpg" width="50%" alt=""/>
 

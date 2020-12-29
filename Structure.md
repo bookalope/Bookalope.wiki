@@ -81,9 +81,11 @@ Every paragraph, page break, and image in your document has a checkbox next to i
 
 There are three ways of creating a selection:
 
-- **Manual selection**: By default, selecting one element will deselect the current selection. Hold the <kbd>Command ⌘</kbd> key on Mac (<kbd>Windows ⊞</kbd> key on Windows) to _add_ more elements to the current selection.
-- **Selecting based on styling**: Every paragraph in your document has a set of style properties (e.g. font and size, weight, color, margins, and more) which serves as the basis for structural classification. Hold down the <kbd>Alt</kbd> key when clicking a single paragraph and Bookalope will select all paragraphs with the exact same style properties. Like with the manual selection, by also holding down the <kbd>Command ⌘</kbd> key you’ll _add_ to the current selection rather than replacing it.
-- **Range of consecutive elements**: If you select a paragraph and then hold down <kbd>Shift</kbd> while selecting a second one, Bookalope selects all paragraphs in between those two, effectively selecting a range. Here, too, hold down the <kbd>Command ⌘</kbd> key to _add_ to the current selection rather than replacing it.
+- **Manual selection**: By default, selecting one element will deselect the current selection. Hold the <kbd>Command ⌘</kbd> key on Mac (or <kbd>Ctrl</kbd> key on Windows) to _add_ more elements to the current selection.
+- **Selecting based on styling**: Every paragraph in your document has a set of style properties (e.g. font and size, weight, color, margins, and more) which serves as the basis for structural classification. Hold down the <kbd>Alt</kbd> key when clicking a single paragraph and Bookalope will select all paragraphs with the exact same style properties. Like with the manual selection, by also holding down the <kbd>Command ⌘</kbd> key on Mac (or <kbd>Ctrl</kbd> key on Windows) you’ll _add_ to the current selection rather than replacing it.
+- **Range of consecutive elements**: If you select a paragraph and then hold down <kbd>Shift</kbd> while selecting a second one, Bookalope selects all paragraphs in between those two, effectively selecting a range. Here, too, hold down the <kbd>Command ⌘</kbd> key on Mac (or <kbd>Ctrl</kbd> key on Windows) to _add_ to the current selection rather than replacing it.
+
+Please note that selecting bulk items works on paragraphs and images separately.
 
 ### Dragging elements
 
