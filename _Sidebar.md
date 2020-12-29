@@ -2,7 +2,6 @@
 
 [Home](home)  
 [A Complete Example](complete-example)  
-[Introduction](introduction)  
 [Using Bookalope](using-bookalope)  
 &emsp;[Account Setup](account-setup)  
 &emsp;[Profile Management](profile-management)  

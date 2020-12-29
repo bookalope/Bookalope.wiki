@@ -12,7 +12,7 @@
 
 You’ve made it to the final page of your document conversion! There’s not much left to do now other than selecting the file format that you’d like to download and have Bookalope build your final files.
 
-We’ve already talked about the difference between the [test version and full version](introduction#test-book-version) of your book in the Introduction. Now, in order to purchase the full version of your converted book, you need to assign a [Plan](profile-management/#plans) to this Bookflow. You can do that either on the [Books overview page](books-and-bookshelves/#books) or you can follow the instructions at the top of this page.
+We’ve already talked about the difference between the [test version and full version](home#test-book-version) of your book in the beginning. Now, in order to purchase the full version of your converted book, you need to assign a [Plan](profile-management/#plans) to this Bookflow. You can do that either on the [Books overview page](books-and-bookshelves/#books) or you can follow the instructions at the top of this page.
 
 ### Page overview
 
