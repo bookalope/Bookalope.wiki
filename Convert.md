@@ -62,6 +62,8 @@ Depending on the plan that you’ve assigned to this Bookflow and depending on t
 
 **Generate missing content from metadata**. Traditionally, books have a cover page, a half-title and a title page, a copyright page, a TOC, and so forth. Given the correct [metadata](web-application#metadata) for your book, Bookalope can generate such content automatically from the metadata. Even better, if you have publisher specific marketing content or would like to add a customized menu into your e/book, then you can do so using this option. Please [contact us](https://bookalope.net/contact.html) to set up this feature and the customized content for your account.
 
+**Generate UTM parameters**. If your ebook contains links to external websites, for example your company’s homepage or social media pages, then Bookalope allows you to track readers’ clicks on those links using standard [UTM parameters](https://en.wikipedia.org/wiki/UTM_parameters) that integrate seamlessly with your existing marketing campaign tracking. Please see our [*Tracking External Link Use in Ebooks* recipe](recipes#tracking-external-link-use-in-ebooks) for more details!
+
 **Exporting notes**. Bookalope manages text notes for you, and upon exporting your book you can choose whether you’d like those notes transformed into footnotes or endnotes. Footnotes are automatically enumerated across the whole book, whereas endnotes restart enumerating with every chapter. Furthermore, Bookalope will look for an “Endnote” chapter to consolidate your notes, and if no such chapter exists in your book it will create one for you.
 
 **Generate placable InDesign Story only**. If you export an InDesign document, you have a choice between converting your document into a styled and designed document, or an unstyled but structured Story file that you can place into your own InDesign documents.
@@ -76,7 +78,7 @@ Once it’s done, Bookalope will make the file available for you to download:
 
 <img src="img/convert-download.jpg" width="75%" alt=""/>
 
-You can download your converted book now. We sometimes add new features to the Bookalope server in which case you’d probably want to delete your current file and convert it again, and that’s what the **Delete** button is for.
+You can download your converted book now. We sometimes add new features to the Bookalope server in which case you’d probably want to delete your current file and convert it again, and that’s what the **Delete** button is for. If you’d like to share your generated book using a public link, then simply click on the **Link** button (the paperclip icon) to copy that public link into your clipboard.
 
 # Done
 

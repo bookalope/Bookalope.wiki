@@ -65,4 +65,6 @@ Clicking that icon takes you to the page where you can edit the metadata for the
 
 **Accessibility information**. This section contains additional metadata that’s only useful for accessible ebooks. If your book is structured well and you supply appropriate alternative text for your images, then Bookalope is able to produce an accessible ebook. However, in some cases you might like to customize the default metadata. That’s what you can do here.
 
+**Urchin Tracking Module (UTM) parameters**. If your ebook contains links to external websites, for example your company’s homepage or social media pages, then Bookalope allows you to track readers’ clicks on those links using standard [UTM parameters](https://en.wikipedia.org/wiki/UTM_parameters) that integrate seamlessly with your existing marketing campaign tracking. While the _Source_ parameter is always set to “ebook,” you can fill in the _Medium_ and _Campaign_ parameters that identify the ebook from which a user navigates to the external website. Please note that this is a feature available only to [Enterprise Plans](profile-management#plans).
+
 When you’re done and have filled in all the fields, click the **Update Bookflow** button to commit your changes to the server, or follow the **Back to all Bookflows** link to abort them.

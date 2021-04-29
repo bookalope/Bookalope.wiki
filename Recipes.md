@@ -6,6 +6,7 @@
 [Book cover image](#book-cover-image)  
 [Managing multiple languages](#managing-multiple-languages)  
 [Footnotes and Endnotes](#footnotes-and-endnotes)  
+[Tracking External Link Use in Ebooks](#tracking-external-link-use-in-ebooks)  
 
 # Introduction
 
@@ -101,3 +102,27 @@ When you export your book you can choose whether you’d like to export the note
 <img src="img/recipes-notes-convert.jpg" width="75%" alt=""/>
 
 Depending on the export file format, Bookalope ensures that your notes are properly styled and accessible.
+
+# Tracking External Link Use in Ebooks
+
+Online marketing campaigns often use so-called _Urchin Tracking Module parameters_ (or [UTM parameters](https://en.wikipedia.org/wiki/UTM_parameters)) that are appended to a URL to gather data about where a visitor of a website comes from. You’ve probably seen such tracking parameters in your browser’s address field:
+
+```
+https://some.address.com/page?utm_source=there&utm_medium=social&utm_campaign=giveaway
+```
+
+Notice all those `utm_something` parameters? They’re there to tell the website more information about the visitor and from where she navigated to the website.
+
+Bookalope allows you to automatically add such tracking parameters to all external links in your ebook. That’s particularly useful if your ebook contains a publisher’s social media links or other resources, and if you’d like to learn how your readers use the external links in your ebook. Please note that this feature is available only with an [Enterprise Plan](profile-management#plans).
+
+Link tracking is easy to set up. Navigate to your [Bookflow’s metadata](web-application#bookflow-metadata) page and fill in the form at the bottom:
+
+<img src="img/recipes-utm.jpg" width="75%" alt=""/>
+
+While the _Source_ of the tracking is always set to “ebook,” you can edit the _Medium_ and _Campaign_ fields to further refine the marketing tracking information. We recommend using the _Medium_ to specify the ebook that contains the external links (e.g. by using the ebook’s ISBN), and you can add more information using the _Campaign_ field.
+
+Once the UTM parameters are defined for a specific Bookflow, you can check the **Generate UTM Parameters** checkbox when you [convert your ebook](convert#converting-your-book):
+
+<img src="img/recipes-utm-enable.jpg" width="75%" alt=""/>
+
+That’s it! All that’s left to do now is to watch your marketing analytics tool pick up that information as readers click the external links in your ebook…
