@@ -237,6 +237,8 @@ You can adjust an image’s horizontal **Alignment** and its **Scale** (i.e. “
 
 Note that Bookalope will alert you to missing alternative text by using a red border around the dropdown button and the text input field!
 
+If you need to replace an image with a new one, then simply click on that image. Clicking on an image opens a file selector which allows you to choose a new image, either in JPG, PNG, or GIF format, and upload that new image to Bookalope.
+
 #### Tables
 
 Like images, you can keep tables as they are or you can set them to be ignored and removed, depending on the label you select.
